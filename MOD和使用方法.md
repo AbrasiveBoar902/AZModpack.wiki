@@ -38,4 +38,11 @@
 36. g4mespeed 妙极了的活塞动画和其他功能，按g打开配置
 37. held item info 拿着物品会显示更多属性（比如附魔），像基岩版那样
 38. horse stats vanilla 对着马按shift并右键可以显示统计（[如果你不懂啥是统计](https://minecraft.fandom.com/zh/wiki/%E9%A9%AC#.E7.BB.9F.E8.AE.A1)）
-39. 
+39. IKnowWhatImDoing 不显示提示按wasd啥的（好像有时候不起作用）
+40. indium 使sodium兼容Fabric Render API（在fabric api里面）
+41. InGameAccountSwitcher 游戏内切换账号，支持微软（实验性）。主界面按钮右下角有个玩家头的图标是切换按钮
+42. IngameIME 全屏显示输入法，不用盲猜了[doge]
+43. inspecio 显示更多信息，比如食物、药水效果等，鼠标移到物品上就会显示
+44. InventoryHUD+ 显示装备耐久（物品栏边上），药水效果和时间（左边），背包（右边）。modmenu中可以配置位置和开/关
+45. InventoryProfilesNext 一键整理和连续合成。容器和背包界面右上角有3个整理按钮。合成界面有一个可以打钩的方框，勾上会自动补充合成原料。暂不支持堆叠潜影盒整理（carpet和tweakeroo可开）
+46. iris 可装光影，可配置光影，兼容sodium。HyperCubeMC的fork。视频设置-右下角
